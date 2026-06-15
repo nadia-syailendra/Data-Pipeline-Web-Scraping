@@ -2,30 +2,24 @@
 
 ## Overview
 
-The project aimed to automate data extraction and organize the collected data into a structured database for further analysis and operational use.
+The project aimed to learn how to extract, transform and store collected data using Web Scraping.
 
-## Workflow
+## Process
 
-1. Web Scraping
-2. Data Cleaning
-3. Data Loading
+1. Extract (Web Scraping)
+2. Transform 
+3. Load 
 
-### Web Scraping
+## Extract
 
----
+Extracted online website store data on item 'Blouse' using Selenium's web driver into HTML format, then using BeautifulSoup to extract the data into Pandas Dataframe.
 
-Extracted Uniqlo's website store data on item 'Blouse' using Selenium's web driver into HTML format, then using BeautifulSoup to extract the data into Pandas Dataframe.
+## Transform
 
-### Data Cleaning
-
----
-
-Performed data cleaning and checked for missing values, data duplicates and inconsistent data types. In this process, I replaced string value, filled missing values, and converted data type where necessary and saved the cleaned data into a csv file.
+Performed data transformation and checked for missing values, data duplicates and inconsistent data types. In this process, I replaced string value, filled missing values, and converted data type where necessary and saved the cleaned data into a csv file.
 
 
-### Data Loading
-
----
+## Load
 
 Created database, table, column names and data types in PostgreSQL, then inserted the cleaned csv file into the table. 
 
@@ -34,9 +28,3 @@ Created database, table, column names and data types in PostgreSQL, then inserte
 Programming Language: Python, SQL
 
 Libraries: Pandas, Selenium, BeautifulSoup
-
-## Conclusion
-
-Web Scraping: Extracted Uniqlo's website store data using Selenium and BeautifulSoup
-Data Cleaning: Transformed data using Pandas 
-Data Loading: Loaded cleaned data using PostgreSQL
